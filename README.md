@@ -1,18 +1,18 @@
-# Hi, I'm Paweł
+# Hi, I'm Paweł 👋
 
 Full Stack Developer from Gdynia, Poland. I work mostly with **Vue.js, Nuxt, NestJS and TypeScript**.
 
-## dotracer.live
+## 📍 dotracer.live
 
 [dotracer.live](https://dotracer.live) is a real-time GPS tracking platform for sports events. I built and launched it on my own.
 
-- 6 live events, 500 GPS devices reporting at once, several thousand simultaneous viewers
-- TCP server with the device communication protocol, Redis pub/sub, WebSocket broadcasting, race replays
-- Nuxt, NestJS, PostgreSQL, Redis, Docker, GitLab CI/CD, k6, Prometheus, Grafana
+- 🏁 6 live events, 500 GPS devices reporting at once, several thousand simultaneous viewers
+- 📡 TCP server with the device communication protocol, Redis pub/sub, WebSocket broadcasting, race replays
+- 🛠️ Nuxt, NestJS, PostgreSQL, Redis, Docker, GitLab CI/CD, k6, Prometheus, Grafana
 
 The code is private, but I'm happy to talk through the architecture.
 
-## Open source
+## 🧩 Open source
 
 14 merged pull requests in the TYPO3 ecosystem. A few of them:
 
@@ -22,7 +22,7 @@ The code is private, but I'm happy to talk through the architecture.
 
 [All merged pull requests](https://github.com/search?q=author%3Amouflondarko+type%3Apr+is%3Amerged&type=pullrequests)
 
-## Contact
+## 📬 Contact
 
 I'm open to new roles, remote or around Gdynia.
 
